@@ -84,13 +84,15 @@ $('ask').onclick = () => {
 // Lens
 const lens = $('lens'), glass = $('glass'), Z = 2.6;
 let px = .665, py = .465;
+// The square painting covers its box, so work out how big it is drawn and what is cropped (matches object-position 20% 50%).
+const drawn = () => { const b = lens.getBoundingClientRect(), s = Math.max(b.width, b.height); return {b, s, x:(b.width-s)*.2, y:(b.height-s)*.5}; };
 const focus = (x, y, go) => {
-  px = x; py = y; const b = lens.getBoundingClientRect(), g = glass.clientWidth;
-  glass.classList.toggle('go', !!go); glass.style.left = x*100+'%'; glass.style.top = y*100+'%';
-  glass.style.backgroundSize = b.width*Z+'px';
-  glass.style.backgroundPosition = `${g/2-x*b.width*Z}px ${g/2-y*b.height*Z}px`;
+  px = x; py = y; const d = drawn(), g = glass.clientWidth;
+  glass.classList.toggle('go', !!go); glass.style.left = d.x+x*d.s+'px'; glass.style.top = d.y+y*d.s+'px';
+  glass.style.backgroundSize = d.s*Z+'px';
+  glass.style.backgroundPosition = `${g/2-x*d.s*Z}px ${g/2-y*d.s*Z}px`;
 };
-const drag = e => { const b = lens.getBoundingClientRect(); focus((e.clientX-b.left)/b.width, (e.clientY-b.top)/b.height); };
+const drag = e => { const d = drawn(); focus((e.clientX-d.b.left-d.x)/d.s, (e.clientY-d.b.top-d.y)/d.s); };
 lens.addEventListener('pointermove', drag); lens.addEventListener('pointerdown', drag);
 const lensSize = new ResizeObserver(()=>focus(px,py)); lensSize.observe(lens);
 const S = [['The watching eyes',.665,.465],['A profile',.73,.59],['One eye, top left',.12,.1]];

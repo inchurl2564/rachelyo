@@ -18,7 +18,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:8px 24p
 .logo{font:400 32px/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
 nav{display:flex;gap:clamp(14px,2.4vw,32px)}
 nav a{text-decoration:none;padding:10px 0;font-weight:500}nav a:hover{text-decoration:underline}
-#curtain{--h:clamp(320px,58svh,680px);height:var(--h);display:flex;overflow:hidden;touch-action:pan-y;background:#000}
+#curtain{--h:clamp(320px,55svh,680px);height:var(--h);display:flex;overflow:hidden;touch-action:pan-y;background:#000}
 #curtain button{position:relative;flex:1 1 0;min-height:0;padding:0;border:0;overflow:hidden;background:#000;transition:flex .55s cubic-bezier(.2,.8,.2,1)}
 #curtain button.on{flex:0 0 min(58vw,calc(var(--h)*var(--r)))}
 #curtain img{position:absolute;height:100%;width:auto;max-width:none;left:var(--x,50%);top:0;transform:translateX(calc(var(--x,50%)*-1));transition:left .55s,transform .55s}
@@ -95,6 +95,15 @@ dialog button{background:none;border:0;padding:0 6px;text-decoration:underline;t
 .bar{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:center}.bar p{margin:0;text-align:center}
 #ask{background:#fff;color:var(--ink);text-decoration:none;padding:0 18px;font-weight:600}
 
+/* Computers: every section except the gallery fills one screen. A minimum, so nothing is cut off in a short window. */
+@media(min-width:961px){
+:root{--screen:min(100svh,75vw)}
+#look,#wall,#about{min-height:var(--screen)}
+#contact{min-height:calc(var(--screen) - 76px);align-content:center;align-items:center}
+#look{grid-template-columns:max(54vw,min(62vw,85svh)) minmax(0,1fr)}
+.lookart{align-self:stretch}.lookart img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:20% 50%}
+.words{align-self:center}
+}
 @media(max-width:960px){#wall{grid-template-columns:minmax(0,1fr);padding-top:0;padding-inline:0}.panel{padding-inline:max(4vw,16px)}}
 @media(max-width:760px) and (orientation:portrait){.room{width:100%;aspect-ratio:1/1.05}#hung{max-width:43%;max-height:38%}}
 @media(max-width:760px){
