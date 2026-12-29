@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rachel Yo, Seattle artist</title>
+<meta name="claude:search" content="Portfolio website for Seattle painter Rachel Yo. Visitors sweep across a curtain of painting slices to open each canvas, browse and filter 23 works, look through a lens for hidden faces, try a painting on a colored wall, and write to the artist. Full-color artist site, gallery, online portfolio.">
+<meta name="description" content="Paintings by Seattle artist Rachel Yo. Color, imagination and the surreal, plus custom pieces and murals.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the paintings</a>
+
+<div class="hero" id="top">
+  <header>
+    <a class="logo" href="#top">Rachel Yo</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#wall">On a wall</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+  <div id="curtain" role="group" aria-label="Slices of every painting. Move across to open one, select to enlarge it."></div>
+  <div class="intro">
+    <h1>I create art that brings color and imagination into living spaces.</h1>
+    <p><span id="cap" class="cap"></span>Paintings, custom pieces and murals by Rachel Yo, Seattle.</p>
+  </div>
+</div>
+
+<main>
+<section id="work">
+  <div class="head"><h2>The paintings</h2><div id="filters" role="group" aria-label="Filter paintings"></div></div>
+  <div id="rows"></div>
+</section>
+
+<section id="look">
+  <div class="lookart" id="lens"><img src="art/11.jpg" alt="Red, yellow and pale blue abstract painting with small eyes and faces drawn into the color" width="1296" height="1296" loading="lazy"><i id="glass" aria-hidden="true"></i></div>
+  <div class="looktext">
+    <h2>Look closer</h2>
+    <p>I create imagery that leaves the viewer asking what the hidden meanings are within a piece.</p>
+    <p class="small">There are eyes and faces in this one. Move the lens to find them.</p>
+    <div class="finds" id="finds"></div>
+  </div>
+</section>
+
+<section id="wall">
+  <div class="room" id="room">
+    <img id="hung" alt="">
+    <svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sun" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".28"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+        <linearGradient id="fl" x1="0" x2="1"><stop stop-color="#b98a5c"/><stop offset="1" stop-color="#7d5636"/></linearGradient>
+        <linearGradient id="so" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7f3ec"/><stop offset="1" stop-color="#d5cdc1"/></linearGradient>
+      </defs>
+      <rect width="1200" height="530" fill="url(#sun)"/>
+      <rect y="516" width="1200" height="14" fill="#fff" opacity=".85"/>
+      <rect y="530" width="1200" height="90" fill="url(#fl)"/>
+      <path d="M0 560H1200M0 594H1200M180 530L150 560M470 530L455 560M760 530L770 560M1020 530L1045 560M320 560L296 594M620 560L620 594M900 560L925 594" stroke="#5e3d24" stroke-opacity=".35" stroke-width="2"/>
+      <path d="M330 566H940L985 584H365Z" fill="#2b190d" opacity=".4"/>
+      <path d="M352 552h12l-3 26h-8zM836 552h12l-1 26h-8z" fill="#4b2f1b"/>
+      <path d="M352 440q0-34 34-34h428q34 0 34 34v70H352z" fill="url(#so)"/>
+      <path d="M600 408v80" stroke="#b9b0a2" stroke-width="3"/>
+      <path d="M372 482q0-12 12-12h210q6 0 6 8v46H372zM600 478q0-8 6-8h210q12 0 12 12v42H600z" fill="#fbf8f2"/>
+      <path d="M318 470q0-24 28-24t28 24v88H330q-12 0-12-12zM826 470q0-24 28-24t28 24v76q0 12-12 12h-44z" fill="#e9e2d7"/>
+      <path d="M854 446q28 0 28 24v76q0 12-12 12h-14z" fill="#b9b0a2" opacity=".6"/>
+      <path d="M374 524H826V558H374z" fill="#cfc6b8"/>
+      <rect id="pillow" x="392" y="420" width="78" height="70" rx="14" transform="rotate(-9 431 455)"/>
+      <rect id="pillow2" x="738" y="424" width="70" height="64" rx="14" transform="rotate(11 773 456)"/>
+      <path d="M1010 578h84l-9-72h-66z" fill="#efe8dc"/><path d="M1062 578h32l-9-72h-26z" fill="#a99f90" opacity=".6"/>
+      <g fill="#1f5a3c"><path d="M1050 510C1040 420 980 390 944 392c20 60 60 80 106 118z"/><path d="M1052 510c-4-100 0-160 34-206 22 70 6 140-34 206z" fill="#2c7a4f"/><path d="M1054 510c20-70 60-104 112-104-14 60-52 84-112 104z"/><path d="M1048 510c-34-70-46-110-34-164 34 36 42 90 34 164z" fill="#174630"/></g>
+    </svg>
+  </div>
+  <div class="panel">
+    <h2>See it on a wall</h2>
+    <p>Pick a painting, then a wall. The colors come from the painting itself. The size is only a guide.</p>
+    <div class="walls" id="walls" role="group" aria-label="Wall color"></div>
+    <div class="picks" id="picks" role="group" aria-label="Painting"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="eye"><img src="art/13.jpg" alt="Painted face with a butterfly wing across the cheek and red scrolling flowers" width="1296" height="1296" loading="lazy"></div>
+  <div class="words">
+    <h2>About Rachel</h2>
+    <p>I use bright pulp to emphasize color's ability to transform mood, curiosity and energy. My art invites both imagination and the surreal. It combines ideas that I have a great deal of passion for, juxtaposed with subtle danger.</p>
+    <p>It is important for me as an artist to give attention to important, current events in my art subtly, inviting the viewer to create their own interpretation and begin their own conversation.</p>
+    <p>Thank you to all of my patrons, past, present and future. Please know that through your patronage, you are helping support my family, my art, the art community at large.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div>
+    <h2>Contact Rachel</h2>
+    <p>I also paint custom pieces and murals. Tell me about your wall, or about a painting you'd like to know more about.</p>
+    <p class="mail"><a href="mailto:rachelyoart@gmail.com">rachelyoart@gmail.com</a></p>
+    <p><button type="button" class="line" id="copymail">Copy address</button> <a class="line" href="https://www.instagram.com/rachelyo_fineart/">Instagram</a></p>
+  </div>
+  <form id="form">
+    <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
+    <label for="f-about">I'm writing about</label>
+    <select id="f-about" name="about"><option>A custom piece</option><option>A mural</option><option>Something else</option></select>
+    <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required></textarea>
+    <button type="submit">Write the email</button>
+    <p id="note" role="status">This opens your email app with the message filled in.</p>
+    <button type="button" class="line" id="copymsg" hidden>Copy message</button>
+  </form>
+</section>
+</main>
+
+<footer><span>© <span id="yr">2026</span> Rachel Yo</span><span>Seattle</span><a href="#top">Back to top</a></footer>
+
+<dialog id="box" aria-label="Painting">
+  <button type="button" id="shut">Close</button>
+  <img id="big" alt="">
+  <div class="bar"><button type="button" id="prev">Previous</button><p id="bigcap"></p><button type="button" id="next">Next</button><button type="button" id="ask">Ask about this painting</button></div>
+</dialog>
+
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>e.value,ids=['f-name','f-about','f-msg'];addEventListener('input',()=>h?.snapshot(()=>ids.map(i=>v($(i)))),true);h?.ready(d=>{if(Array.isArray(d))ids.forEach((i,k)=>{if(d[k])$(i).value=d[k]})})</script>
+</body>
+</html>
