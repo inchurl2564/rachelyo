@@ -6,7 +6,6 @@ const W = [
  ['04',.7755,'#911b51',['#a8a1cb','#981d55','#5358a3','#231f60'],'abstract','Magenta and indigo in motion'],
  ['03',1,'#9b1117',['#252644','#c4161d','#995371','#5d1518'],'figures','Half a face in red and blue-black'],
  ['22',1.2729,'#901d20',['#1f626e','#c8a651','#a56434','#991f22'],'water','A red sun setting into a patterned sea'],
- ['14',1,'#9d0f0f',['#406d34','#c61414','#e1b96f','#a37544'],'figures','A cheetah among red poppies','72%'],
  ['13',1,'#942313',['#d8bd8a','#b92c18','#a26b3b','#6e2b18'],'figures','A face with a butterfly wing and red flowers','68%'],
  ['16',2.4828,'#a00d0d',['#d7b243','#f41413','#e76b3d','#9f110e'],'figures','One eye in red, yellow and black','27%'],
  ['19',1.2681,'#93211a',['#2a4970','#b5a034','#a4251d','#502327'],'land','A blue river through burning hills'],
@@ -35,9 +34,9 @@ const open = w => {
   document.querySelector('.hero').style.setProperty('--g', w.c); $('cap').textContent = w.t + '.';
 };
 const hang = () => {
-  set = small.matches ? ['12','03','22','14','13','19','15','11','05','20','01','06'].map(by) : W;
+  set = small.matches ? ['12','03','22','13','16','19','15','11','05','20','01','06'].map(by) : W;
   cur.innerHTML = set.map(w=>`<button type="button" data-id="${w.id}" style="--r:${w.r};--x:${w.x}" aria-label="Enlarge: ${w.t}"><img src="art/${w.id}-s.jpg" alt="" draggable="false"></button>`).join('');
-  open(by('14'));
+  open(by('13'));
 };
 const at = e => { const b = cur.getBoundingClientRect(); return set[Math.max(0,Math.min(set.length-1,Math.floor((e.clientX-b.left)/b.width*set.length)))]; };
 cur.addEventListener('pointermove', e=>open(at(e)));
@@ -54,7 +53,7 @@ hang(); small.addEventListener('change', hang);
 // Gallery
 const F = [['all','All'],['water','Water'],['figures','Faces and creatures'],['land','Land'],['abstract','Abstract']];
 let list = W;
-const G = ['14','06','13','22','10','20','12','15','11','17','19','18','23','03','09','16','04','05','02','07','01','21','08'].map(by);
+const G = ['13','06','22','10','20','12','15','11','17','19','18','23','03','09','16','04','05','02','07','01','21','08'].map(by);
 const fill = f => {
   list = G.filter(w=>f==='all'||w.g.includes(f));
   $('rows').innerHTML = list.map(w=>`<button type="button" data-id="${w.id}" style="--r:${w.r};--c:${w.c}" aria-label="Enlarge: ${w.t}"><img src="art/${w.id}-s.jpg" alt="${w.t}" loading="lazy"></button>`).join('');
