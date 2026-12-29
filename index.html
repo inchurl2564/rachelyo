@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#work">Skip to the paintings</a>
@@ -87,7 +87,9 @@
 </section>
 </main>
 
-<footer><span>© <span id="yr">2026</span> Rachel Yo</span><span>Seattle</span><a href="#top">Back to top</a></footer>
+<footer><span>© <span id="yr">2026</span> Rachel Yo</span><span>Seattle</span></footer>
+
+<a id="up" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
 
 <dialog id="box" aria-label="Painting">
   <button type="button" id="shut">Close</button>
@@ -95,7 +97,7 @@
   <div class="bar"><button type="button" id="prev">Previous</button><p id="bigcap"></p><button type="button" id="next">Next</button><button type="button" id="ask">Ask about this painting</button></div>
 </dialog>
 
-<script src="site.js?v=3"></script>
+<script src="site.js?v=5"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>e.value,ids=['f-name','f-about','f-msg'];addEventListener('input',()=>h?.snapshot(()=>ids.map(i=>v($(i)))),true);h?.ready(d=>{if(Array.isArray(d))ids.forEach((i,k)=>{if(d[k])$(i).value=d[k]})})</script>
 </body>
 </html>

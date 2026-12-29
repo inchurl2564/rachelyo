@@ -125,5 +125,9 @@ $('form').addEventListener('submit', e=>{
   const a = document.createElement('a'); a.href = `mailto:${M}?subject=${encodeURIComponent('Hello from '+$('f-name').value)}&body=${encodeURIComponent(text())}`; a.click();
 });
 $('copymsg').onclick = e => copy(text(), e.currentTarget);
+// Back-to-top button, shown once the opening screen has scrolled away
+const upShow = new IntersectionObserver(([e])=>$('up').classList.toggle('on', !e.isIntersecting), {rootMargin:'-35% 0px 0px'});
+upShow.observe($('top'));
+
 $('yr').textContent = new Date().getFullYear();
 }
