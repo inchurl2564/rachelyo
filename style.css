@@ -53,7 +53,7 @@ h1{font-size:clamp(36px,4.5vw,70px)}
 .room{position:relative;isolation:isolate;width:var(--rw);aspect-ratio:12/7;justify-self:center;overflow:hidden}
 .stage{background:var(--w);transition:background .6s;position:absolute;height:100%;aspect-ratio:12/7;left:50%;top:0;transform:translateX(-50%)}
 .light,.things{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}
-.light{background:url(room/light.jpg) center/100% 100%;mix-blend-mode:multiply}
+.light{background:url(room/light.jpg?v=4) center/100% 100%;mix-blend-mode:multiply}
 #hung{position:absolute;left:49%;top:29%;transform:translate(-50%,-50%);max-width:46%;max-height:42%;width:auto;height:auto;box-shadow:1px 1px 0 #0006,4px 5px 6px #0005,14px 18px 30px #0005}
 .panel{display:grid;gap:18px}
 .panel p{margin:0}

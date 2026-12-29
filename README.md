@@ -15,4 +15,4 @@ The room was rendered in Blender. Two models come from the [Khronos glTF Sample 
 - Glam Velvet Sofa, © 2021 Wayfair, LLC, by Eric Chadwick
 - Diffuse Transmission Plant, © 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick, from a CC0 original by Rico Cilliers
 
-The floor texture is from [three.js](https://github.com/mrdoob/three.js) (MIT).
+The rift-sawn white oak floor texture was generated for this site.
