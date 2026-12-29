@@ -43,36 +43,18 @@
 
 <section id="wall">
   <div class="room" id="room">
-    <img id="hung" alt="">
-    <svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="sun" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".28"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
-        <linearGradient id="fl" x1="0" x2="1"><stop stop-color="#b98a5c"/><stop offset="1" stop-color="#7d5636"/></linearGradient>
-        <linearGradient id="so" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7f3ec"/><stop offset="1" stop-color="#d5cdc1"/></linearGradient>
-      </defs>
-      <rect width="1200" height="530" fill="url(#sun)"/>
-      <rect y="516" width="1200" height="14" fill="#fff" opacity=".85"/>
-      <rect y="530" width="1200" height="90" fill="url(#fl)"/>
-      <path d="M0 560H1200M0 594H1200M180 530L150 560M470 530L455 560M760 530L770 560M1020 530L1045 560M320 560L296 594M620 560L620 594M900 560L925 594" stroke="#5e3d24" stroke-opacity=".35" stroke-width="2"/>
-      <path d="M330 566H940L985 584H365Z" fill="#2b190d" opacity=".4"/>
-      <path d="M352 552h12l-3 26h-8zM836 552h12l-1 26h-8z" fill="#4b2f1b"/>
-      <path d="M352 440q0-34 34-34h428q34 0 34 34v70H352z" fill="url(#so)"/>
-      <path d="M600 408v80" stroke="#b9b0a2" stroke-width="3"/>
-      <path d="M372 482q0-12 12-12h210q6 0 6 8v46H372zM600 478q0-8 6-8h210q12 0 12 12v42H600z" fill="#fbf8f2"/>
-      <path d="M318 470q0-24 28-24t28 24v88H330q-12 0-12-12zM826 470q0-24 28-24t28 24v76q0 12-12 12h-44z" fill="#e9e2d7"/>
-      <path d="M854 446q28 0 28 24v76q0 12-12 12h-14z" fill="#b9b0a2" opacity=".6"/>
-      <path d="M374 524H826V558H374z" fill="#cfc6b8"/>
-      <rect id="pillow" x="392" y="420" width="78" height="70" rx="14" transform="rotate(-9 431 455)"/>
-      <rect id="pillow2" x="738" y="424" width="70" height="64" rx="14" transform="rotate(11 773 456)"/>
-      <path d="M1010 578h84l-9-72h-66z" fill="#efe8dc"/><path d="M1062 578h32l-9-72h-26z" fill="#a99f90" opacity=".6"/>
-      <g fill="#1f5a3c"><path d="M1050 510C1040 420 980 390 944 392c20 60 60 80 106 118z"/><path d="M1052 510c-4-100 0-160 34-206 22 70 6 140-34 206z" fill="#2c7a4f"/><path d="M1054 510c20-70 60-104 112-104-14 60-52 84-112 104z"/><path d="M1048 510c-34-70-46-110-34-164 34 36 42 90 34 164z" fill="#174630"/></g>
-    </svg>
+    <div class="stage">
+      <img id="hung" alt="">
+      <div class="light"></div>
+      <img class="things" src="room/things.webp" width="2000" height="1167" alt="Sunlit living room with a pale velvet sofa, a plant and a side table" loading="lazy">
+    </div>
   </div>
   <div class="panel">
     <h2>See it on a wall</h2>
     <p>Pick a painting, then a wall. The colors come from the painting itself. The size is only a guide.</p>
     <div class="walls" id="walls" role="group" aria-label="Wall color"></div>
     <div class="picks" id="picks" role="group" aria-label="Painting"></div>
+    <p class="credit">Computer-generated room. Sofa by Wayfair and plant by Darmstadt Graphics Group, adapted, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   </div>
 </section>
 

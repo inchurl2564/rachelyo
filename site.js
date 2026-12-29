@@ -102,7 +102,6 @@ let hung = by('20');
 const paint = s => {
   $('room').style.setProperty('--w', s);
   for (const b of $('walls').children) b.setAttribute('aria-pressed', b.dataset.s===s);
-  const o = hung.s.filter(x=>x!==s); $('pillow').setAttribute('fill', o[0]); $('pillow2').setAttribute('fill', o[1]||o[0]);
 };
 const put = w => {
   hung = w; $('hung').src = `art/${w.id}.jpg`; $('hung').alt = w.t + ', hung above a sofa';
